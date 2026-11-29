@@ -1,12 +1,12 @@
 {
   "seen": {},
   "fp": {},
-  "tg_offset": 654625425,
+  "tg_offset": 654625427,
   "paused": false,
   "recent": [],
   "stats": {
     "checks": 0,
     "sent": 0
   },
-  "backoff_until": 1795983682.0615077
+  "backoff_until": 1795984600.3706324
 }
