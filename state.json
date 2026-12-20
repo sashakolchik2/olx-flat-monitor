@@ -8,9 +8,5 @@
     "checks": 0,
     "sent": 0
   },
-<<<<<<< Updated upstream
-  "backoff_until": 1797743757.5362232
-=======
-  "backoff_until": 1797745484.782503
->>>>>>> Stashed changes
+  "backoff_until": 1797746403.5011601
 }
